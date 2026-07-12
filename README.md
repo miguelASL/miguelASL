@@ -3,14 +3,14 @@
 </div>
 
 <h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-  Miguel Ángel Sarmiento Levy
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  &nbsp;Miguel Ángel Sarmiento Levy&nbsp;
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h1>
 
 <p align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6A0DAD&center=true&vCenter=true&width=650&lines=Backend+Developer;Analista+de+Datos;Data+Engineer;Power+BI+%7C+SQL+%7C+Python" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1000&color=6A0DAD&center=true&vCenter=true&width=700&lines=Backend+Developer+%7C+Data+Engineer;Turning+raw+data+into+strategic+decisions;Python+%7C+SQL+%7C+Power+BI+%7C+Azure;Sports+Analytics+%26+ML+Enthusiast" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msarmientolevy@gmail.com)
 [![Instagram](https://img.shields.io/badge/@data__sarmi-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/data_sarmi/)
 [![TikTok](https://img.shields.io/badge/@data__sarmi-%23000000.svg?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@data_sarmi/)
-[![Spotify](https://img.shields.io/badge/Spotify-%231ED760.svg?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/show/3nz8yOXAfpmdYxSrkwyhLe)
+[![Spotify](https://img.shields.io/badge/Podcast-%231ED760.svg?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/show/3nz8yOXAfpmdYxSrkwyhLe)
 
 </div>
 
@@ -29,21 +29,25 @@
 
 ## 🧠 Sobre mí
 
-Backend Developer, Analista de Datos y Data Engineer con experiencia en soluciones de datos robustas, automatización de procesos y analítica aplicada a negocio. Combino visión técnica y analítica para construir pipelines, dashboards y sistemas escalables que convierten datos en decisiones.
+Soy **Backend Developer, Data Analyst** construyo soluciones que van desde la ingesta cruda de datos hasta decisiones accionables de negocio.
 
-Actualmente trabajo en i2CAT Foundation como Software Engineer, con foco en desarrollo backend, gestión de datos y construcción de soluciones técnicas mantenibles.
+Me muevo con igual soltura en el diseño de pipelines ETL, el modelado de datos, el desarrollo backend y la visualización avanzada. No me quedo en las capas técnicas: busco que cada solución tenga impacto real.
 
-**Certificaciones:** SQL Associate · EF SET C1 · Formación en Big Data y Business Intelligence
+Lo que me diferencia: **combino rigor técnico con visión analítica** y una obsesión por el detalle que viene de años trabajando con datos deportivos — donde los números mienten si los tratas sin contexto.
+
+> *"Los datos no hablan solos. Hace falta alguien que sepa hacerles las preguntas correctas."*
 
 ---
 
-## 🚀 Enfoque profesional
+## 🎯 Áreas de impacto
 
-- Desarrollo backend orientado a datos.
-- Análisis y visualización con Power BI.
-- Automatización con Python, SQL y Power Automate.
-- Integración de datos con SharePoint, Power Platform y Azure.
-- Modelado de datos y soluciones escalables.
+| Área | Qué construyo |
+|---|---|
+| 🏗️ **Data Engineering** | Pipelines ETL robustos, ingesta automatizada, transformación a escala |
+| 📊 **Analytics & BI** | Dashboards Power BI orientados a decisión, DAX avanzado, KPIs estratégicos |
+| 🤖 **Machine Learning** | Modelos predictivos con XGBoost, LightGBM, Random Forest aplicados a casos reales |
+| ⚙️ **Backend & APIs** | Servicios REST con Flask, SQLAlchemy, Docker — limpios y mantenibles |
+| 🔄 **Automatización** | Power Automate + Python + GitHub Actions para flujos sin fricción |
 
 ---
 
@@ -58,20 +62,20 @@ Actualmente trabajo en i2CAT Foundation como Software Engineer, con foco en desa
 ![NumPy](https://img.shields.io/badge/NumPy-0D3182?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-0E3A5A?style=for-the-badge&logo=xgboost&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F7B?style=for-the-badge&logo=plotly&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-5272B4?style=for-the-badge&logo=seaborn&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F7B?style=for-the-badge&logo=plotly&logoColor=white)
 
-### Plataformas & Cloud
+### Cloud & Plataformas
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
 ![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
-### DevOps & Herramientas
+### DevOps & Backend
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -80,88 +84,87 @@ Actualmente trabajo en i2CAT Foundation como Software Engineer, con foco en desa
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
-### Aprendiendo ahora
+### En construcción 🔨
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-
----
-
-## 🎓 Formación y credenciales
-
-- Máster en Big Data y Business Intelligence.
-- Bootcamp en Análisis de Datos.
-- Certificación SQL Associate.
-- EF SET C1 en inglés.
-- Experiencia profesional en i2CAT Foundation y TOOOLS.
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 
 ---
 
 ## 🚀 Proyectos Destacados
 
-### 🌍 [Sistema de Analítica - Mundial 2026](https://github.com/miguelASL/futbol_prediccion) ⭐
-> Proyecto principal: pipeline end-to-end para predicción deportiva con ML
+### 🌍 [Sistema de Analítica — Mundial 2026](https://github.com/miguelASL/futbol_prediccion) &nbsp;⭐ Featured
+> Pipeline end-to-end de predicción deportiva con Machine Learning aplicado al fútbol real
 
-- ETL: Transfermarkt scraping → Python → SQL Server.
-- ML: XGBoost + LightGBM + RandomForest (68%+ accuracy).
-- Dashboard: Power BI con análisis de value bets.
-- Alertas: reportes automáticos y sistema de trading.
+Pipeline completo desde scraping hasta predicción en producción. El proyecto más ambicioso del perfil: integra ingesta automatizada, modelado ML con ensemble de algoritmos y un sistema de alertas para value bets.
 
-**Tecnologías:** `Python` `SQL Server` `Power BI` `XGBoost` `LightGBM` `Transfermarkt API` `Power Automate` `Plotly`
+- **ETL:** Transfermarkt scraping → Python → SQL Server
+- **ML:** XGBoost + LightGBM + Random Forest — **68%+ accuracy**
+- **Visualización:** Dashboard Power BI con análisis táctico y estadístico
+- **Automatización:** Reportes automáticos + sistema de alertas vía Power Automate
+
+`Python` `SQL Server` `Power BI` `XGBoost` `LightGBM` `Transfermarkt API` `Power Automate` `Plotly`
 
 ---
 
-### ⚽ [Analisis FC Barcelona 2024/25](https://github.com/miguelASL/Barcelona-FC)
+### ⚽ [Análisis FC Barcelona 2024/25](https://github.com/miguelASL/Barcelona-FC)
+> Temporada completa bajo la lupa: datos, contexto y visualización
 
-Analisis completo de la temporada: resultados por jornada, estadisticas individuales/colectivas, rendimiento ofensivo-defensivo y dashboards dinamicos.
+Análisis integral por jornada: rendimiento ofensivo/defensivo, estadísticas individuales y colectivas, evolución de métricas clave a lo largo de la temporada.
 
-**Tecnologías:** `Python` `Pandas` `Matplotlib` `Seaborn` `Power BI`
+`Python` `Pandas` `Matplotlib` `Seaborn` `Power BI`
 
 ---
 
 ### 🏆 [Final Champions League 2024](https://github.com/miguelASL/final_champions_2024)
+> Análisis táctico y estadístico de la UCL 2024
 
-Analisis tactico y estadistico de la UCL 2024. Estrategias de equipos, predicciones, metricas clave y diagramas tacticos interactivos.
+Métricas clave, predicciones, comparativa de estrategias y diagramas tácticos interactivos de la final más vista del año.
 
-**Tecnologías:** `Python` `Pandas` `Matplotlib` `Seaborn`
-
----
-
-### 🇪🇸 [España - Eurocopa 2024](https://github.com/miguelASL/Eurocopa_Espana)
-
-Rendimiento de la seleccion española: posesion, goles esperados (xG), rendimiento defensivo/ofensivo y modelos predictivos para eliminatorias.
-
-**Tecnologías:** `Python` `Pandas` `Visualizacion estadistica`
+`Python` `Pandas` `Matplotlib` `Seaborn`
 
 ---
 
-### 🎮 [Fitness API](https://github.com/miguelASL/ayuda_fitnes)
+### 🇪🇸 [España — Eurocopa 2024](https://github.com/miguelASL/Eurocopa_Espana)
+> De campeones, con datos
 
-API REST para gestion de rutinas, seguimiento de progreso y visualizacion de estadisticas personales.
+Posesión, Expected Goals (xG), rendimiento defensivo y modelos predictivos para cada ronda. Un viaje analítico por el torneo que ganó España.
 
-**Tecnologías:** `Python` `Flask` `SQLAlchemy` `Docker`
+`Python` `Pandas` `Visualización estadística`
+
+---
+
+### 🏋️ [Fitness API](https://github.com/miguelASL/ayuda_fitnes)
+> Backend limpio para gestión de rutinas y progreso personal
+
+API REST con arquitectura clara: gestión de rutinas, seguimiento de progreso y estadísticas personales visualizadas. Desplegable con Docker.
+
+`Python` `Flask` `SQLAlchemy` `Docker`
 
 ---
 
 ### 🎵 [Spotify Artist Analytics](https://github.com/miguelASL/analisis_sportify)
+> ¿Qué escuchas realmente? Los datos de Spotify, analizados
 
-Analisis de artistas via Spotify API: canciones populares, evolucion musical, generos dominantes. Dashboard Dash/Plotly.
+Integración con Spotify API para analizar artistas: popularidad, evolución musical, géneros dominantes. Dashboard interactivo con Dash + Plotly.
 
-**Tecnologías:** `Python` `Spotify API` `Dash` `Plotly`
+`Python` `Spotify API` `Dash` `Plotly`
 
 ---
 
 ### 🎥 [Netflix Data Analysis](https://github.com/miguelASL/Analisis_netflix)
+> Patrones de consumo, clustering y géneros dominantes
 
-Exploracion de patrones de consumo Netflix: historial, generos favoritos, series mas vistas. Clustering K-Means.
+Exploración del historial de visualización: géneros favoritos, series más vistas y segmentación de contenido con K-Means.
 
-**Tecnologías:** `Python` `Pandas` `Matplotlib` `Seaborn` `K-Means`
+`Python` `Pandas` `Matplotlib` `Seaborn` `K-Means`
 
 ---
 
-## 📊 Estadisticas GitHub
+## 📊 GitHub en números
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=miguelASL&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguelASL&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=miguelASL&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguelASL&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 </div>
 
 <div align="center">
@@ -173,39 +176,52 @@ Exploracion de patrones de consumo Netflix: historial, generos favoritos, series
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=miguelASL&theme=radical" alt="Languages by Repo" style="width: 48%; height: auto; max-height: 200px;" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=miguelASL&theme=radical&utcOffset=2" alt="Productive Time" style="width: 48%; height: auto; max-height: 200px;" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=miguelASL&theme=radical" style="width: 48%;" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=miguelASL&theme=radical&utcOffset=2" style="width: 48%;" />
 </div>
 
 ---
 
-## 🎯 En que estoy trabajando
+## 🎓 Formación y credenciales
+
+- 🎓 **Máster en Big Data y Business Intelligence**
+- 🔬 **Bootcamp en Análisis de Datos**
+- 🏅 **SQL Associate** — Certificación oficial
+- 🌐 **EF SET C1** — Inglés profesional
+- 🏢 Experiencia en **i2CAT Foundation** y **TOOOLS**
+
+---
+
+## 🔭 Ahora mismo estoy...
 
 ```text
-📚 Aprendiendo Microsoft Fabric & dbt
-   └─ Migracion pipelines cloud
+📦  Migrando pipelines a Microsoft Fabric
+🌿  Explorando transformación de datos con dbt
+⚽  Iterando el sistema de predicción del Mundial 2026
 ```
 
 ---
 
-## 🤝 Contribuciones
+## 🤝 ¿Colaboramos?
 
-Bienvenidas! 🛠️ Steps: Fork → Branch → Commit → Push → Pull Request.
+Si tienes un proyecto de datos, análisis deportivo, o simplemente quieres hablar de arquitecturas — la puerta está abierta.
 
-**Tips:** Documentacion, tests y comunicación clara.
+`Fork → Branch → Commit → Push → Pull Request`
+
+Valoro la documentación, los tests y la comunicación clara tanto como el código limpio.
 
 ---
 
 ## 📝 Licencia
 
-[MIT](https://choosealicense.com/licenses/mit/)
+[MIT](https://choosealicense.com/licenses/mit/) — Úsalo, mejóralo, compártelo.
 
 ---
 
 <div align="center">
-  <h3>👀 Gracias por visitar mi perfil</h3>
-  <img src="https://komarev.com/ghpvc/?username=miguelASL&label=Visitas&color=blueviolet&style=for-the-badge" alt="Profile views" />
+  <h3>Gracias por llegar hasta aquí 👋</h3>
+  <img src="https://komarev.com/ghpvc/?username=miguelASL&label=Visitas+al+perfil&color=6A0DAD&style=for-the-badge" alt="Profile views" />
   <br><br>
-  <p><strong>Construyendo soluciones de datos, backend y automatización.</strong></p>
-  <p>Si valoras este enfoque, una ⭐ ayuda a dar visibilidad al perfil.</p>
+  <p><em>Construyendo en la intersección entre datos, backend y decisiones que importan.</em></p>
+  <p>Si algo de lo que ves te resulta útil — una ⭐ es la mejor forma de decírmelo.</p>
 </div>
