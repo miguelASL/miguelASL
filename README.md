@@ -197,7 +197,6 @@ Exploración del historial de visualización: géneros favoritos, series más vi
 ```text
 📦  Migrando pipelines a Microsoft Fabric
 🌿  Explorando transformación de datos con dbt
-⚽  Iterando el sistema de predicción del Mundial 2026
 ```
 
 ---
