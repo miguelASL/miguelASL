@@ -160,11 +160,6 @@ Exploración del historial de visualización con clustering K-Means: géneros fa
   <img src="https://github-profile-trophy.vercel.app/?username=miguelASL&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
 </div>
 
-<div align="center">
-  <img src="https://github-profile-summary-card.vercel.app/api/cards/repos-per-language?username=miguelASL&theme=tokyonight" style="width: 48%;" />
-  <img src="https://github-profile-summary-card.vercel.app/api/cards/productive-time?username=miguelASL&theme=tokyonight&utcOffset=2" style="width: 48%;" />
-</div>
-</content>
 ---
 
 ## 🎓 Formación y credenciales
