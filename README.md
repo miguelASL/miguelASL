@@ -105,7 +105,7 @@ Backend Developer y Data Analyst. Construyo el camino completo entre datos crudo
 
 ## 🚀 Proyectos Destacados
 
-### 🌍 [Sistema de Analítica — Mundial 2026](https://github.com/miguelASL/futbol_prediccion) ⭐ *Featured*
+### 🌍 [Sistema de Analítica — Mundial 2026](https://github.com/miguelASL/futbol_prediccion) ⭐⭐
 Pipeline end-to-end de predicción deportiva, desde scraping hasta un modelo en producción con sistema de alertas.
 
 - **ETL:** Transfermarkt scraping → Python → SQL Server
@@ -148,6 +148,7 @@ Exploración del historial de visualización con clustering K-Means: géneros fa
 
 ## 📊 GitHub en números
 
+
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=miguelASL&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
@@ -157,7 +158,7 @@ Exploración del historial de visualización con clustering K-Means: géneros fa
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=miguelASL&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
+  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=miguelASL&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
 </div>
 
 ---
