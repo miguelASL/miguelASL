@@ -105,7 +105,7 @@ Backend Developer y Data Analyst. Construyo el camino completo entre datos crudo
 
 ## 🚀 Proyectos Destacados
 
-### 🌍 [Sistema de Analítica — Mundial 2026](https://github.com/miguelASL/futbol_prediccion) ⭐⭐
+### 🌍 [Sistema de Analítica — Mundial 2026](https://github.com/miguelASL/PrediccionMundial) ⭐⭐
 Pipeline end-to-end de predicción deportiva, desde scraping hasta un modelo en producción con sistema de alertas.
 
 - **ETL:** Transfermarkt scraping → Python → SQL Server
