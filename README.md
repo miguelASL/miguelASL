@@ -157,10 +157,6 @@ Exploración del historial de visualización con clustering K-Means: géneros fa
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=miguelASL&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
 </div>
 
-<div align="center">
-  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=miguelASL&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
-</div>
-
 ---
 
 ## 🎓 Formación y credenciales
