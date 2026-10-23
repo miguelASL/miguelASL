@@ -1,204 +1,125 @@
 <div align="center">
-  <img src="https://github.com/miguelASL/miguelASL/blob/main/portada.jpeg" alt="Banner" width="100%">
+  <img src="./portada.jpeg" alt="Miguel Ángel Sarmiento Levy — Data Engineer" width="100%">
+
+  <h1>Miguel Ángel Sarmiento Levy</h1>
+  <h3>Data Engineer · BI Developer</h3>a
+  <p>📍 Málaga, Spain &nbsp;·&nbsp; 🟢 <b>Open to new opportunities</b></p>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6A0DAD&center=true&vCenter=true&width=600&lines=ETL+Pipelines+%C2%B7+Databricks+%C2%B7+Power+BI" alt="ETL Pipelines · Databricks · Power BI">
+
+  <p>
+    <a href="https://www.linkedin.com/in/miguel-sarmiento-levy/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="mailto:msarmientolevy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+    <a href="https://github.com/miguelASL"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  </p>
 </div>
-
-<h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26">
-  &nbsp;Miguel Ángel Sarmiento Levy
-</h1>
-
-<p align="center">
-  <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6A0DAD&center=true&vCenter=true&width=700&lines=Backend+Developer+%7C+Data+Engineer;Turning+raw+data+into+strategic+decisions;Python+%7C+SQL+%7C+Power+BI+%7C+Azure;Sports+Analytics+%26+ML+Enthusiast" alt="Typing SVG" />
-  </a>
-</p>
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-sarmiento-levy/)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/miguelASL)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:msarmientolevy@gmail.com)
-[![Instagram](https://img.shields.io/badge/@data__sarmi-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/data_sarmi/)
-[![TikTok](https://img.shields.io/badge/@data__sarmi-%23000000.svg?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@data_sarmi/)
-[![Spotify](https://img.shields.io/badge/Podcast-%231ED760.svg?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/show/3nz8yOXAfpmdYxSrkwyhLe)
-
-</div>
-
-<p align="center">
-  <a href="#-sobre-mí">Sobre mí</a> ·
-  <a href="#-áreas-de-impacto">Áreas de impacto</a> ·
-  <a href="#️-stack-tecnológico">Stack</a> ·
-  <a href="#-proyectos-destacados">Proyectos</a> ·
-  <a href="#-formación-y-credenciales">Formación</a> ·
-  <a href="#-colaboramos">Contacto</a>
-</p>
 
 ---
 
-## 🧠 Sobre mí
+> **I turn raw data into business decisions.**
+> I design ETL pipelines and data models with Python, SQL and Databricks, and deliver them as Power BI dashboards.
+> I own the full lifecycle: ingestion, transformation, modeling and visualization.
 
-Backend Developer y Data Analyst. Construyo el camino completo entre datos crudos y decisiones de negocio: pipelines ETL, modelado de datos, backend y visualización avanzada.
+## 💼 What I bring
 
-- **Diseño e implemento** pipelines ETL y arquitecturas de datos de extremo a extremo.
-- **Desarrollo** dashboards y modelos analíticos orientados a decisión, no solo a reporte.
-- **Aplico** machine learning a problemas reales, con foco en analítica deportiva.
-- **Priorizo** el impacto: cada solución debe resolver algo, no solo mostrar datos.
+- **End-to-end data engineering:** ingestion, transformation with Spark/Databricks, and loading into SQL Server and Azure.
+- **Decision-driven BI:** semantic models, DAX and KPIs that answer real business questions.
+- **Advanced analytics:** statistical modeling, simulation and clustering applied to real-world problems.
+- **Automation:** workflows with Python, Power Automate and GitHub Actions that eliminate manual work.
+- **Software engineering:** containerized REST APIs with Docker and version control with Git.
 
-> *"Los datos no hablan solos. Hace falta alguien que sepa hacerles las preguntas correctas."*
+## 🛠️ Tech Stack
 
----
-
-## 🎯 Áreas de impacto
-
-| Área | Qué construyo |
+| Area | Technologies |
 |---|---|
-| 🏗️ **Data Engineering** | Pipelines ETL robustos, ingesta automatizada, transformación a escala |
-| 📊 **Analytics & BI** | Dashboards Power BI orientados a decisión, DAX avanzado, KPIs estratégicos |
-| 🤖 **Machine Learning** | Modelos predictivos con XGBoost, LightGBM y Random Forest aplicados a casos reales |
-| ⚙️ **Backend & APIs** | Servicios REST con Flask y SQLAlchemy, contenerizados con Docker |
-| 🔄 **Automatización** | Power Automate + Python + GitHub Actions para flujos sin fricción |
+| **Data Engineering** | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) ![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
+| **BI & Analytics** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F7B?style=flat-square&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+| **Cloud** | ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white) |
+| **Automation** | ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white) ![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=flat-square&logo=powerapps&logoColor=white) ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white) |
+| **DevOps & Backend** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
+| **Currently learning** | ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white) · migrating pipelines to Microsoft Fabric |
 
----
+## 🚀 Featured Projects
 
-## 🛠️ Stack Tecnológico
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Data & Analytics**
+### 🌍 [FIFA Match Intelligence Lab](https://github.com/miguelASL/PrediccionMundial)
+International match prediction using a **Dixon-Coles** model (MLE), **Monte Carlo simulation** and an interactive What-If panel in **Streamlit**.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0D3182?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-0E3A5A?style=for-the-badge&logo=xgboost&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F7B?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-5272B4?style=for-the-badge&logo=seaborn&logoColor=white)
+`Python` `Streamlit` `Statistics`
 
-**Cloud & Plataformas**
+</td>
+<td width="50%" valign="top">
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
-![Power Apps](https://img.shields.io/badge/Power%20Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
-![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=for-the-badge&logo=microsoftsharepoint&logoColor=white)
+### 🇪🇸 [Spain — Euro 2024](https://github.com/miguelASL/Eurocopa_Espana)
+Tournament analysis covering possession, xG and defensive performance, with a SQL data model and a Power BI report.
 
-**DevOps & Backend**
+`Python` `SQL` `Power BI`
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-000000?style=for-the-badge&logo=python&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-**En construcción 🔨**
+### ⚽ [FC Barcelona 2024/25](https://github.com/miguelASL/Barcelona-FC)
+Matchday-by-matchday analysis of attacking and defensive performance and how key metrics evolved.
 
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+`Python` `Pandas` `Jupyter`
 
----
-
-## 🚀 Proyectos Destacados
-
-### 🌍 [Sistema de Analítica — Mundial 2026](https://github.com/miguelASL/PrediccionMundial) ⭐⭐
-Pipeline end-to-end de predicción deportiva, desde scraping hasta un modelo en producción con sistema de alertas.
-
-- **ETL:** Transfermarkt scraping → Python → SQL Server
-- **ML:** ensemble XGBoost + LightGBM + Random Forest — **68%+ accuracy**
-- **Producto:** dashboard Power BI de análisis táctico + alertas automáticas de value bets vía Power Automate
-
-`Python` `SQL Server` `Power BI` `XGBoost` `LightGBM` `Power Automate` `Plotly`
-
-### ⚽ [Análisis FC Barcelona 2024/25](https://github.com/miguelASL/Barcelona-FC)
-Análisis integral por jornada de la temporada completa: rendimiento ofensivo/defensivo y evolución de métricas clave.
-
-`Python` `Pandas` `Matplotlib` `Seaborn` `Power BI`
+</td>
+<td valign="top">
 
 ### 🏆 [Final Champions League 2024](https://github.com/miguelASL/final_champions_2024)
-Análisis táctico y estadístico de la final más vista del año: métricas clave, predicciones y diagramas tácticos interactivos.
+Tactical and statistical analysis of the final, with a Power BI report.
 
-`Python` `Pandas` `Matplotlib` `Seaborn`
+`Python` `Pandas` `Power BI`
 
-### 🇪🇸 [España — Eurocopa 2024](https://github.com/miguelASL/Eurocopa_Espana)
-Recorrido analítico por el torneo que ganó España: posesión, Expected Goals (xG), rendimiento defensivo y modelos predictivos por ronda.
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-`Python` `Pandas` `Visualización estadística`
+### 🏋️ [Fitness API](https://github.com/miguelASL/ayuda_fitness)
+REST API for managing workout routines and tracking progress, deployable with Docker.
 
-### 🏋️ [Fitness API](https://github.com/miguelASL/ayuda_fitnes)
-API REST con arquitectura limpia para gestión de rutinas, seguimiento de progreso y estadísticas personales, desplegable con Docker.
+`Java` `Spring Boot` `Docker`
 
-`Python` `Flask` `SQLAlchemy` `Docker`
+</td>
+<td valign="top">
 
-### 🎵 [Spotify Artist Analytics](https://github.com/miguelASL/analisis_sportify)
-Integración con Spotify API para analizar popularidad, evolución musical y géneros dominantes de artistas, con dashboard interactivo.
+### 🎵 [Spotify Artist Analytics](https://github.com/miguelASL/analisis_sportify) · 🎥 [Netflix Analysis](https://github.com/miguelASL/Analisis_netflix)
+Artist popularity analysis via the Spotify API, and Netflix viewing-history segmentation with K-Means.
 
-`Python` `Spotify API` `Dash` `Plotly`
+`Python` `Plotly` `K-Means`
 
-### 🎥 [Netflix Data Analysis](https://github.com/miguelASL/Analisis_netflix)
-Exploración del historial de visualización con clustering K-Means: géneros favoritos, series más vistas y segmentación de contenido.
+</td>
+</tr>
+</table>
 
-`Python` `Pandas` `Matplotlib` `Seaborn` `K-Means`
+## 🎓 Education & Credentials
 
----
-
-## 📊 GitHub en números
-
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=miguelASL&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=miguelASL&theme=tokyo-night&hide_border=true" alt="Activity Graph"/>
-</div>
-
----
-
-## 🎓 Formación y credenciales
-
-- 🎓 **Máster en Big Data y Business Intelligence**
-- 🔬 **Bootcamp en Análisis de Datos**
-- 🏅 **SQL Associate** — Certificación oficial
-- 🌐 **EF SET C1** — Inglés profesional
-- 🏢 Experiencia en **i2CAT Foundation** y **TOOOLS**
-
----
-
-## 🔭 Ahora mismo estoy...
-
-```text
-📦  Migrando pipelines a Microsoft Fabric
-🌿  Explorando transformación de datos con dbt
-```
-
----
-
-## 🤝 ¿Colaboramos?
-
-Si tienes un proyecto de datos, análisis deportivo, o quieres hablar de arquitecturas de datos, la puerta está abierta.
-
-- 📬 Escríbeme por [email](mailto:msarmientolevy@gmail.com) o [LinkedIn](https://www.linkedin.com/in/miguel-sarmiento-levy/)
-- 🔀 Flujo de contribución: `Fork → Branch → Commit → Push → Pull Request`
-- ✅ Valoro documentación, tests y comunicación clara tanto como el código limpio
-
----
-
-## 📝 Licencia
-
-[MIT](https://choosealicense.com/licenses/mit/) — Úsalo, mejóralo, compártelo.
+| | |
+|---|---|
+| 🎓 **Master's in Big Data & Business Intelligence** | 🔬 **Data Analytics Bootcamp** |
+| 🏅 **SQL Associate** (certification) | 🌐 **EF SET C1** (professional English) |
+| 🏢 Experience at **i2CAT Foundation** | 🏢 Experience at **TOOOLS** |
 
 ---
 
 <div align="center">
-  <h3>Gracias por llegar hasta aquí 👋</h3>
-  <img src="https://komarev.com/ghpvc/?username=miguelASL&label=Visitas+al+perfil&color=6A0DAD&style=for-the-badge" alt="Profile views" />
-  <br><br>
-  <p><em>Construyendo en la intersección entre datos, backend y decisiones que importan.</em></p>
-  <p>Si algo de lo que ves te resulta útil, una ⭐ es la mejor forma de decírmelo.</p>
+
+### 🤝 Looking for a Data Engineer or BI Developer?
+
+I'm open to new opportunities. If your team needs someone who turns data into decisions, let's talk.
+
+<a href="mailto:msarmientolevy@gmail.com"><img src="https://img.shields.io/badge/Email_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+<a href="https://www.linkedin.com/in/miguel-sarmiento-levy/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+
+<sub>I also share data content on
+<a href="https://www.instagram.com/data_sarmi/">Instagram</a> ·
+<a href="https://www.tiktok.com/@data_sarmi/">TikTok</a> ·
+<a href="https://open.spotify.com/show/3nz8yOXAfpmdYxSrkwyhLe">Podcast</a></sub>
+
 </div>
-</content>
