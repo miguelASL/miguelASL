@@ -103,7 +103,7 @@ Artist popularity analysis via the Spotify API, and Netflix viewing-history segm
 | | |
 |---|---|
 | 🎓 **Master's in Big Data & Business Intelligence** | 🔬 **Data Analytics Bootcamp** |
-| 🏅 **SQL Associate** (certification) | 🌐 **EF SET C1** (professional English) |
+| 🏅 **SQL Associate** (certification) | 🌐 **EF SET B2** (professional English) |
 | 🏢 Experience at **i2CAT Foundation** | 🏢 Experience at **TOOOLS** |
 
 ---
